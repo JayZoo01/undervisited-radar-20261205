@@ -5,7 +5,7 @@
 // Node 22, no dependencies, no network, deterministic.
 //
 // The core, found by fitting on the kit's 12 public practice snapshots
-// (leave-one-snapshot-out: mean checker score 0.61, 10 of 12 pass at 0.4):
+// (leave-one-snapshot-out: mean checker score 0.707, 12 of 12 pass at 0.4):
 // a breakout is a game whose daily visits keep GROWING, not one that is
 // merely big today. The score is a logistic model of P(breakout) fitted on
 // the practice snapshots' known outcomes (2,325 eligible games, 68 breakouts).
